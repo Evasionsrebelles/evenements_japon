@@ -2,72 +2,11 @@
   "source": "https://www.kanpai.fr/calendrier-japon",
   "months": [
     {
-      "url": "https://www.kanpai.fr/calendrier-japon/novembre-2026",
-      "month_slug": "novembre",
-      "year": 2026,
-      "title": "Événements de novembre 2026 au Japon",
-      "days": [
-        {
-          "day": 30,
-          "weekday_letter": "L",
-          "date_iso": "2026-11-30",
-          "events": []
-        }
-      ]
-    },
-    {
       "url": "https://www.kanpai.fr/calendrier-japon/decembre-2026",
       "month_slug": "decembre",
       "year": 2026,
       "title": "Événements de décembre 2026 au Japon",
       "days": [
-        {
-          "day": 1,
-          "weekday_letter": "M",
-          "date_iso": "2026-12-01",
-          "events": []
-        },
-        {
-          "day": 2,
-          "weekday_letter": "M",
-          "date_iso": "2026-12-02",
-          "events": [
-            {
-              "text": "Festival nocturne Chichibu Yomatsuri à Saitama ( Kanto )",
-              "links": [],
-              "type": "multi-day",
-              "is_start": true,
-              "is_end": false,
-              "filtres": [
-                "Festivals"
-              ]
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "weekday_letter": "J",
-          "date_iso": "2026-12-03",
-          "events": []
-        },
-        {
-          "day": 4,
-          "weekday_letter": "V",
-          "date_iso": "2026-12-04",
-          "events": []
-        },
-        {
-          "day": 5,
-          "weekday_letter": "S",
-          "date_iso": "2026-12-05",
-          "events": []
-        },
-        {
-          "day": 6,
-          "weekday_letter": "D",
-          "date_iso": "2026-12-06",
-          "events": []
-        },
         {
           "day": 7,
           "weekday_letter": "L",
@@ -6215,10 +6154,300 @@
           "events": []
         }
       ]
+    },
+    {
+      "url": "https://www.kanpai.fr/calendrier-japon/novembre-2028",
+      "month_slug": "novembre",
+      "year": 2028,
+      "title": "Événements de novembre 2028 au Japon",
+      "days": [
+        {
+          "day": 1,
+          "weekday_letter": "M",
+          "date_iso": "2028-11-01",
+          "events": [
+            {
+              "text": "Inu no Hi , le jour du Chien au Japon (non férié)",
+              "links": [],
+              "type": "one-day",
+              "filtres": [
+                "Jour spécial"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "weekday_letter": "J",
+          "date_iso": "2028-11-02",
+          "events": []
+        },
+        {
+          "day": 3,
+          "weekday_letter": "V",
+          "date_iso": "2028-11-03",
+          "events": [
+            {
+              "text": "Bunka no Hi , le jour de la Culture au Japon ( férié )",
+              "links": [],
+              "type": "one-day",
+              "filtres": [
+                "Jours fériés",
+                "Jour spécial"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "weekday_letter": "S",
+          "date_iso": "2028-11-04",
+          "events": []
+        },
+        {
+          "day": 5,
+          "weekday_letter": "D",
+          "date_iso": "2028-11-05",
+          "events": []
+        },
+        {
+          "day": 6,
+          "weekday_letter": "L",
+          "date_iso": "2028-11-06",
+          "events": []
+        },
+        {
+          "day": 7,
+          "weekday_letter": "M",
+          "date_iso": "2028-11-07",
+          "events": []
+        },
+        {
+          "day": 8,
+          "weekday_letter": "M",
+          "date_iso": "2028-11-08",
+          "events": []
+        },
+        {
+          "day": 9,
+          "weekday_letter": "J",
+          "date_iso": "2028-11-09",
+          "events": [
+            {
+              "text": "Journée nationale des pompiers et de sensibilisation aux incendies 火の用心 (numéro d'appel d'urgence : 119)",
+              "links": [],
+              "type": "one-day",
+              "filtres": [
+                "Jour spécial"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "weekday_letter": "V",
+          "date_iso": "2028-11-10",
+          "events": []
+        },
+        {
+          "day": 11,
+          "weekday_letter": "S",
+          "date_iso": "2028-11-11",
+          "events": [
+            {
+              "text": "Journée mondiale de l'origami",
+              "links": [],
+              "type": "one-day",
+              "filtres": [
+                "Jour spécial"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 12,
+          "weekday_letter": "D",
+          "date_iso": "2028-11-12",
+          "events": []
+        },
+        {
+          "day": 13,
+          "weekday_letter": "L",
+          "date_iso": "2028-11-13",
+          "events": []
+        },
+        {
+          "day": 14,
+          "weekday_letter": "M",
+          "date_iso": "2028-11-14",
+          "events": []
+        },
+        {
+          "day": 15,
+          "weekday_letter": "M",
+          "date_iso": "2028-11-15",
+          "events": [
+            {
+              "text": "Shichi-go-san , la fête des enfants de 3-5-7 ans au Japon (non férié)",
+              "links": [],
+              "type": "one-day",
+              "filtres": []
+            }
+          ]
+        },
+        {
+          "day": 16,
+          "weekday_letter": "J",
+          "date_iso": "2028-11-16",
+          "events": [
+            {
+              "text": "Anniversaire de Shigeru Miyamoto (né en 1952), créateur de Mario et Zelda",
+              "links": [],
+              "type": "one-day",
+              "filtres": [
+                "Anniversaire"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 17,
+          "weekday_letter": "V",
+          "date_iso": "2028-11-17",
+          "events": []
+        },
+        {
+          "day": 18,
+          "weekday_letter": "S",
+          "date_iso": "2028-11-18",
+          "events": [
+            {
+              "text": "Date anniversaire de la mise en service de la carte Suica (2001)",
+              "links": [],
+              "type": "one-day",
+              "filtres": [
+                "Anniversaire"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 19,
+          "weekday_letter": "D",
+          "date_iso": "2028-11-19",
+          "events": [
+            {
+              "text": "Journée mondiale des toilettes",
+              "links": [],
+              "type": "one-day",
+              "filtres": [
+                "Jour spécial"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 20,
+          "weekday_letter": "L",
+          "date_iso": "2028-11-20",
+          "events": []
+        },
+        {
+          "day": 21,
+          "weekday_letter": "M",
+          "date_iso": "2028-11-21",
+          "events": []
+        },
+        {
+          "day": 22,
+          "weekday_letter": "M",
+          "date_iso": "2028-11-22",
+          "events": []
+        },
+        {
+          "day": 23,
+          "weekday_letter": "J",
+          "date_iso": "2028-11-23",
+          "events": [
+            {
+              "text": "Kinro Kansha no Hi , la fête du Travail au Japon ( férié ) et Thanksgiving",
+              "links": [],
+              "type": "one-day",
+              "filtres": [
+                "Jours fériés"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 24,
+          "weekday_letter": "V",
+          "date_iso": "2028-11-24",
+          "events": []
+        },
+        {
+          "day": 25,
+          "weekday_letter": "S",
+          "date_iso": "2028-11-25",
+          "events": []
+        },
+        {
+          "day": 26,
+          "weekday_letter": "D",
+          "date_iso": "2028-11-26",
+          "events": []
+        },
+        {
+          "day": 27,
+          "weekday_letter": "L",
+          "date_iso": "2028-11-27",
+          "events": []
+        },
+        {
+          "day": 28,
+          "weekday_letter": "M",
+          "date_iso": "2028-11-28",
+          "events": []
+        },
+        {
+          "day": 29,
+          "weekday_letter": "M",
+          "date_iso": "2028-11-29",
+          "events": []
+        },
+        {
+          "day": 30,
+          "weekday_letter": "J",
+          "date_iso": "2028-11-30",
+          "events": []
+        }
+      ]
     }
   ],
   "japantravel_source": "https://api.japantravel.com/api/articles",
   "japantravel_events": [
+    {
+      "source": "japantravel",
+      "id": 72927,
+      "title": "teamLab: Hama-rikyu Gardens 2026",
+      "slug": "teamlab-hama-rikyu-gardens",
+      "lang": "en",
+      "event_date": {
+        "start": "2026-12-01 18:00:00",
+        "end": "2026-12-24 21:15:00",
+        "unknown_start_time": null,
+        "unknown_end_time": null
+      },
+      "event_general_price": 2500,
+      "event_free": false,
+      "category": {
+        "id": 3,
+        "code": "culture",
+        "name": "Culture"
+      },
+      "url": "https://en.japantravel.com/tokyo/teamlab-hama-rikyu-gardens/72927",
+      "filtres": []
+    },
     {
       "source": "japantravel",
       "id": 72904,
@@ -6270,7 +6499,7 @@
       "slug": "tokyo-illumilia",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-05 16:30:00",
+        "start": "2026-12-01 16:30:00",
         "end": "2027-02-14 23:30:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -6289,7 +6518,7 @@
       "source": "japantravel",
       "id": 72901,
       "title": "The Tokyo Ekimachi Chorus Christmas Concert  2026",
-      "slug": "the-tokyo-ekimachi-chorus-christmas-concert",
+      "slug": "tokyo-ekimachi-chorus-christmas-concert",
       "lang": "en",
       "event_date": {
         "start": "2026-12-10 12:00:00",
@@ -6304,7 +6533,7 @@
         "code": "activity",
         "name": "Activities"
       },
-      "url": "https://en.japantravel.com/tokyo/the-tokyo-ekimachi-chorus-christmas-concert/72901",
+      "url": "https://en.japantravel.com/tokyo/tokyo-ekimachi-chorus-christmas-concert/72901",
       "filtres": []
     },
     {
@@ -6381,56 +6610,12 @@
     },
     {
       "source": "japantravel",
-      "id": 72791,
-      "title": "Open Hasami 2026",
-      "slug": "open-hasami",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-03 23:59:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/nagasaki/open-hasami/72791",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 72790,
-      "title": "MOMIJI AQUARIUM by NAKED 2026",
-      "slug": "momiji-aquarium-by-naked",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 10:00:00",
-        "end": "2026-11-08 20:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 2800,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/tokyo/momiji-aquarium-by-naked/72790",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
       "id": 72786,
       "title": "Atami Plum Garden Maple Festival 2026",
       "slug": "atami-plum-garden-maple-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-14 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-06 23:59:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -6454,7 +6639,7 @@
       "slug": "manten-1059-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-07 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-27 23:59:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -6467,28 +6652,6 @@
         "name": null
       },
       "url": "https://en.japantravel.com/shizuoka/manten-1059-illumination/72782",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 72776,
-      "title": "Yokai Afternoon Tea 2026",
-      "slug": "yokai-afternoon-tea",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 12:00:00",
-        "end": "2026-11-01 23:59:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 7500,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/osaka/yokai-afternoon-tea/72776",
       "filtres": []
     },
     {
@@ -6517,72 +6680,6 @@
     },
     {
       "source": "japantravel",
-      "id": 72766,
-      "title": "NAKED Tsukimi in the Sky 2026",
-      "slug": "naked-tsukimi-in-the-sky",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 18:00:00",
-        "end": "2026-11-15 21:40:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 1800,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/aichi/naked-tsukimi-in-the-sky/72766",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 72765,
-      "title": "Pokémon GO Wild Area: Sendai/Tohoku 2026",
-      "slug": "pokemon-go-wild-area-sendaitohoku",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-06 10:00:00",
-        "end": "2026-11-08 18:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/miyagi/pokemon-go-wild-area-sendaitohoku/72765",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 72764,
-      "title": "Koshiki Marathon 2026",
-      "slug": "koshiki-marathon",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-08 00:00:00",
-        "end": "2026-11-08 23:59:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 5000,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/kagoshima/koshiki-marathon/72764",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
       "id": 72760,
       "title": "Wakayama Jazz Marathon 2026",
       "slug": "wakayama-jazz-marathon",
@@ -6605,34 +6702,12 @@
     },
     {
       "source": "japantravel",
-      "id": 72759,
-      "title": " Detective Conan TV Anime 30th Anniversary: Artistic Fireworks 2026",
-      "slug": "detective-conan-tv-anime-30th-anniversary-artistic-fireworks",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-21 17:00:00",
-        "end": "2026-11-21 23:59:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/kanagawa/detective-conan-tv-anime-30th-anniversary-artistic-fireworks/72759",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
       "id": 72758,
       "title": "THE WORLD OF BIOHAZARD 30th Anniversary Exhibition 2026",
       "slug": "the-world-of-biohazard-30th-anniversary-exhibition",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 10:00:00",
+        "start": "2026-12-01 10:00:00",
         "end": "2026-12-24 21:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -6649,34 +6724,12 @@
     },
     {
       "source": "japantravel",
-      "id": 72757,
-      "title": "Pokémon and Athletes' Techniques Exhibition 2026",
-      "slug": "pokemon-and-athletes-techniques-exhibition",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 10:00:00",
-        "end": "2026-11-23 17:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": true,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/tokyo/pokemon-and-athletes-techniques-exhibition/72757",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
       "id": 72755,
       "title": "Louvre Museum Exhibition 2026",
       "slug": "louvre-museum-exhibition-1",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 10:00:00",
+        "start": "2026-12-01 10:00:00",
         "end": "2026-12-13 20:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -6693,80 +6746,12 @@
     },
     {
       "source": "japantravel",
-      "id": 72748,
-      "title": "Kissako TOKOROZAWA TEA FES 2026",
-      "slug": "kissako-tokorozawa-tea-fes",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 11:00:00",
-        "end": "2026-11-03 16:30:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": true,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/saitama/kissako-tokorozawa-tea-fes/72748",
-      "filtres": [
-        "Festivals"
-      ]
-    },
-    {
-      "source": "japantravel",
-      "id": 72745,
-      "title": "Halloween Sweets Buffet & Afternoon Tea at Hilton Nagoya 2026",
-      "slug": "halloween-sweets-buffet-afternoon-tea-at-hilton-nagoya",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 15:00:00",
-        "end": "2026-11-04 17:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 5500,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/aichi/halloween-sweets-buffet-afternoon-tea-at-hilton-nagoya/72745",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 72743,
-      "title": "Arts and Crafts: From William Morris to Frank Lloyd Wright 2026",
-      "slug": "arts-and-crafts-from-william-morris-to-frank-lloyd-wright",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 10:00:00",
-        "end": "2026-11-03 18:30:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 1300,
-      "event_free": false,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/shimane/arts-and-crafts-from-william-morris-to-frank-lloyd-wright/72743",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
       "id": 72739,
       "title": "MAPPA Expo 15th Anniversary 2026",
       "slug": "mappa-expo-15th-anniversary",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 10:00:00",
+        "start": "2026-12-01 10:00:00",
         "end": "2026-12-07 18:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -6783,36 +6768,12 @@
     },
     {
       "source": "japantravel",
-      "id": 72735,
-      "title": "Tokyo Harvest Festival 2026",
-      "slug": "tokyo-harvest-festival",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-21 10:00:00",
-        "end": "2026-11-22 17:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": true,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/tokyo/tokyo-harvest-festival/72735",
-      "filtres": [
-        "Festivals"
-      ]
-    },
-    {
-      "source": "japantravel",
       "id": 72733,
       "title": "Pokémon Observatory 2026",
       "slug": "pokemon-observatory",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 09:00:00",
+        "start": "2026-12-01 09:00:00",
         "end": "2026-12-06 16:30:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -6834,7 +6795,7 @@
       "slug": "naked-meets-nijo-castle",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 18:00:00",
+        "start": "2026-12-01 18:00:00",
         "end": "2026-12-05 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -6869,28 +6830,6 @@
         "name": "Culture"
       },
       "url": "https://en.japantravel.com/tokyo/maroon-5-tokyo-tour/72710",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 72705,
-      "title": "Moomin x Kobe Port Tower: A Part of Kobe  2026",
-      "slug": "moomin-x-kobe-port-tower-a-part-of-kobe",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-30 23:59:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/hyogo/moomin-x-kobe-port-tower-a-part-of-kobe/72705",
       "filtres": []
     },
     {
@@ -7062,7 +7001,7 @@
       "slug": "snoopy-hug-your-happiness-exhibition",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 09:30:00",
+        "start": "2026-12-01 09:30:00",
         "end": "2027-01-26 18:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -7121,28 +7060,6 @@
         "name": null
       },
       "url": "https://en.japantravel.com/niigata/tour-de-tsumari/72656",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 72655,
-      "title": "TOKYO RUN UP 2026",
-      "slug": "tokyo-run-up",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-15 09:00:00",
-        "end": "2026-11-15 15:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/tokyo/tokyo-run-up/72655",
       "filtres": []
     },
     {
@@ -7240,7 +7157,7 @@
       "slug": "hotel-floria-tokyo",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 23:59:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -7375,35 +7292,13 @@
     },
     {
       "source": "japantravel",
-      "id": 72529,
-      "title": "Echigo-Tsumari Art Triennale 2026",
-      "slug": "echigo-tsumari-art-triennale",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-08 23:59:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/niigata/echigo-tsumari-art-triennale/72529",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
       "id": 72527,
       "title": " 2026",
       "slug": "-1",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-01 00:00:00",
-        "end": "2026-12-01 23:59:00",
+        "start": "2026-12-08 00:00:00",
+        "end": "2026-12-08 23:59:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -7424,8 +7319,8 @@
       "slug": "gaudi-windows-on-the-future",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-01 00:00:00",
-        "end": "2026-12-01 23:59:00",
+        "start": "2026-12-08 00:00:00",
+        "end": "2026-12-08 23:59:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -7861,28 +7756,6 @@
     },
     {
       "source": "japantravel",
-      "id": 72368,
-      "title": "Tennozu Water Opera 2026",
-      "slug": "tennozu-water-opera",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-06 00:00:00",
-        "end": "2026-11-08 00:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/tokyo/tennozu-water-opera/72368",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
       "id": 72364,
       "title": "Sumida Okinawa Festival 2027",
       "slug": "sumida-okinawa-festival",
@@ -8000,7 +7873,7 @@
       "slug": "galaxy-teamlab-continuous-life-death-at-the-now-of-eternity",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -8112,8 +7985,8 @@
       "slug": "hida-kamioka-hatsu-kompira-yoi-festival",
       "lang": "en",
       "event_date": {
-        "start": "2027-02-21 00:00:00",
-        "end": "2027-02-21 00:00:00",
+        "start": "2027-02-20 11:00:00",
+        "end": "2027-02-20 21:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -8427,28 +8300,6 @@
     },
     {
       "source": "japantravel",
-      "id": 72226,
-      "title": "Marie Antoinette Style 2026",
-      "slug": "marie-antoinette-style",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-23 00:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/kanagawa/marie-antoinette-style/72226",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
       "id": 72220,
       "title": "Hottoyuda Northern Japan Snowball Fight 2027",
       "slug": "hottoyuda-northern-japan-snowball-fight",
@@ -8524,7 +8375,7 @@
       "slug": "what-a-wonderful-world-exhibition",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-14 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-03-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -8616,7 +8467,7 @@
       "slug": "mika-ninagawa-with-eim-dogo-onsen-dogo-art",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -8680,12 +8531,12 @@
     {
       "source": "japantravel",
       "id": 72149,
-      "title": "Kobe Countdown Festival 2026",
+      "title": "Kobe Countdown Festival 2026-2027",
       "slug": "kobe-countdown-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-31 00:00:00",
-        "end": "2026-12-31 00:00:00",
+        "start": "2026-12-31 20:00:00",
+        "end": "2027-01-01 02:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -8708,7 +8559,7 @@
       "slug": "shunan-winter-tree-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-28 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-04 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -8820,12 +8671,12 @@
     {
       "source": "japantravel",
       "id": 72060,
-      "title": "Sobue Ginkgo Festival 2026",
+      "title": "Sobue Ginkgo Festival 2027",
       "slug": "sobue-ginkgo-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-22 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-22 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -8892,12 +8743,12 @@
     {
       "source": "japantravel",
       "id": 72035,
-      "title": "Hamburger Festival 2026",
+      "title": "Hamburger Festival 2027",
       "slug": "hamburger-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-30 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -8938,12 +8789,12 @@
     {
       "source": "japantravel",
       "id": 72007,
-      "title": "Mino Washi Akari Art Exhibition 2026",
+      "title": "Mino Washi Akari Art Exhibition 2027",
       "slug": "mino-washi-akari-art-exhibition",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-10-11 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -9008,7 +8859,7 @@
       "slug": "sumida-river-sumi-yume-art-project",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-20 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -9030,7 +8881,7 @@
       "slug": "sumida-art-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-20 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -9876,8 +9727,8 @@
       "slug": "mount-fuji-marathon",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-13 00:00:00",
-        "end": "2026-12-14 00:00:00",
+        "start": "2026-12-12 00:00:00",
+        "end": "2026-12-13 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -10124,12 +9975,12 @@
     {
       "source": "japantravel",
       "id": 71795,
-      "title": "Aichi Triennale 2026",
+      "title": "Aichi Triennale 2027",
       "slug": "aichi-triennale",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-09-12 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -11412,12 +11263,12 @@
     {
       "source": "japantravel",
       "id": 71411,
-      "title": "Shonan International Marathon 2026",
+      "title": "Shonan International Marathon 2027",
       "slug": "shonan-international-marathon",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-06 00:00:00",
-        "end": "2026-12-07 00:00:00",
+        "start": "2027-12-06 00:00:00",
+        "end": "2027-12-06 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -11912,7 +11763,7 @@
         "code": "culture",
         "name": "Culture"
       },
-      "url": "https://en.japantravel.com/event/santera-mairi-festival/71295",
+      "url": "https://en.japantravel.com/gifu/santera-mairi-festival/71295",
       "filtres": [
         "Festivals"
       ]
@@ -12428,7 +12279,7 @@
       "slug": "izu-shirahama-aloe-flower-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-04 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -12518,8 +12369,8 @@
       "slug": "national-snow-mountain-thanksgiving-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-13 00:00:00",
-        "end": "2026-12-14 00:00:00",
+        "start": "2026-12-16 15:00:00",
+        "end": "2026-12-16 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -12564,7 +12415,7 @@
       "slug": "aollumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-14 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-23 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -12586,8 +12437,8 @@
       "slug": "okazaki-yoimairi",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-06 00:00:00",
-        "end": "2026-12-21 00:00:00",
+        "start": "2026-12-05 00:00:00",
+        "end": "2026-12-26 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -12632,7 +12483,7 @@
       "slug": "azabudai-hills-christmas-market",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-22 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -12654,7 +12505,7 @@
       "slug": "osaka-castle-illuminage",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-01 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -12694,12 +12545,12 @@
     {
       "source": "japantravel",
       "id": 71013,
-      "title": "Ritsurin Autumn Illumination 2026",
+      "title": "Ritsurin Autumn Illumination 2027",
       "slug": "ritsurin-autumn-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-21 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -12788,8 +12639,8 @@
       "slug": "winter-comiket",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-29 00:00:00",
-        "end": "2026-12-31 00:00:00",
+        "start": "2026-12-29 10:30:00",
+        "end": "2026-12-31 16:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -15110,12 +14961,12 @@
       "slug": "uminaka-candle-night",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-14 00:00:00",
-        "end": "2026-12-25 00:00:00",
+        "start": "2026-12-12 17:30:00",
+        "end": "2026-12-13 20:45:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
-      "event_general_price": 290,
+      "event_general_price": 430,
       "event_free": false,
       "category": {
         "id": 3,
@@ -15132,7 +14983,7 @@
       "slug": "omotesando-fendi-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -15198,7 +15049,7 @@
       "slug": "tokyo-german-village-christmas-market",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-08 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-13 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -15450,7 +15301,7 @@
       "slug": "himeji-otemae-street-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-22 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-22 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -15518,7 +15369,7 @@
       "slug": "tachikawa-sansan-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-17 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -15538,12 +15389,12 @@
     {
       "source": "japantravel",
       "id": 70292,
-      "title": "Ryujinkyo Autumn Foliage Festival 2026",
+      "title": "Ryujinkyo Autumn Foliage Festival 2027",
       "slug": "ryujinkyo-autumn-foliage-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-10-31 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -15770,7 +15621,7 @@
       "slug": "osaka-christmas-market",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -16258,7 +16109,7 @@
       "slug": "fuji-textile-week",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -16302,7 +16153,7 @@
       "slug": "mihama-american-village-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-03-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -17339,28 +17190,6 @@
         "name": "Culture"
       },
       "url": "https://en.japantravel.com/tokyo/sunshine-city-bon-odori/70030",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 70024,
-      "title": "Malaysia Fair 2026",
-      "slug": "malaysia-fair",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 10:00:00",
-        "end": "2026-11-01 18:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": true,
-      "category": {
-        "id": null,
-        "code": null,
-        "name": null
-      },
-      "url": "https://en.japantravel.com/tokyo/malaysia-fair/70024",
       "filtres": []
     },
     {
@@ -20306,7 +20135,7 @@
       "slug": "yokohama-bay-quarter-christmas-forest",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -20374,7 +20203,7 @@
       "slug": "tokyo-tower-city-light-fantasia",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -20392,12 +20221,12 @@
     {
       "source": "japantravel",
       "id": 69366,
-      "title": "Night Walk at Showa Kinen Park 2026",
+      "title": "Night Walk at Showa Kinen Park 2027",
       "slug": "night-walk-at-showa-kinen-park",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-10-29 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -20418,7 +20247,7 @@
       "slug": "shuzenji-niji-no-sato-autumn-light-up",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -20440,7 +20269,7 @@
       "slug": "moon-light-rose-garden",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-26 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -20554,7 +20383,7 @@
       "slug": "atami-marine-fireworks-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 20:20:00",
+        "start": "2026-12-01 20:20:00",
         "end": "2027-02-21 20:40:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -20574,12 +20403,12 @@
     {
       "source": "japantravel",
       "id": 69312,
-      "title": "Inatori Hosono Kogen Pampas Grass Festival 2026",
+      "title": "Inatori Hosono Kogen Pampas Grass Festival 2027",
       "slug": "inatori-hosono-kogen-pampas-grass-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-12-01 00:00:00",
+        "start": "2027-10-31 00:00:00",
+        "end": "2027-12-01 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -20762,12 +20591,12 @@
     {
       "source": "japantravel",
       "id": 69227,
-      "title": "Czech Festival (Czech Christmas Market) 2026",
+      "title": "Czech Festival (Czech Christmas Market) 2027",
       "slug": "czech-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-04 11:00:00",
-        "end": "2026-12-06 20:00:00",
+        "start": "2027-10-11 00:00:00",
+        "end": "2027-10-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -21200,12 +21029,12 @@
     {
       "source": "japantravel",
       "id": 69037,
-      "title": "Philippine Festival 2026",
+      "title": "Philippine Festival 2027",
       "slug": "philippine-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-29 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -21272,7 +21101,7 @@
       "slug": "rospongi-mideutaun-aiseu-seukeiting",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-23 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22196,7 +22025,7 @@
       "slug": "festival-of-the-lights-in-osaka",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-03 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22244,7 +22073,7 @@
       "slug": "зимняя-фантазия-в-парке-манно",
       "lang": "ru",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22266,7 +22095,7 @@
       "slug": "nankinmachi-lantern-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22314,7 +22143,7 @@
       "slug": "다이코-라이트업-폭포와-터널",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22336,7 +22165,7 @@
       "slug": "tokyo-midtown-christmas",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-12 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22358,7 +22187,7 @@
       "slug": "okinawa-tropical-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-24 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22382,7 +22211,7 @@
       "slug": "thomas-land-christmas-2021",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-08 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22404,7 +22233,7 @@
       "slug": "miyagase-christmas",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-22 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22426,7 +22255,7 @@
       "slug": "akihabara-udx-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22448,7 +22277,7 @@
       "slug": "подсветка-водопада-и-туннеля-в-дайго",
       "lang": "ru",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22470,7 +22299,7 @@
       "slug": "awaji-highway-oasis-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-03 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22494,7 +22323,7 @@
       "slug": "azumino-park-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22516,7 +22345,7 @@
       "slug": "thác-nước-ở-daigo-và-đường-hầm-ánh-sáng",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22538,7 +22367,7 @@
       "slug": "inzai-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22560,7 +22389,7 @@
       "slug": "roppongi-christmas-market",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-22 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22582,7 +22411,7 @@
       "slug": "legoland-bricxmas",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22600,12 +22429,12 @@
     {
       "source": "japantravel",
       "id": 67976,
-      "title": "Shounsanso Autumn Leaves Light-up 2026",
+      "title": "Shounsanso Autumn Leaves Light-up 2027",
       "slug": "shounsanso-autumn-leaves-light-up",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-06 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-06 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -22650,7 +22479,7 @@
       "slug": "tokyo-midtown-ice-skating-rink",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-23 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22672,7 +22501,7 @@
       "slug": "laguna-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-05 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22716,7 +22545,7 @@
       "slug": "hana-biyori-x-bamboo-akari",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -22758,12 +22587,12 @@
     {
       "source": "japantravel",
       "id": 67824,
-      "title": "Four Seasons Cherry Blossom Festival 2026",
+      "title": "Four Seasons Cherry Blossom Festival 2027",
       "slug": "four-seasons-cherry-blossom-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-15 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -22856,7 +22685,7 @@
       "slug": "ueno-artist-project-2021",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-16 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-08 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -23590,8 +23419,8 @@
       "slug": "световое-шоу-в-сэндае",
       "lang": "ru",
       "event_date": {
-        "start": "2026-12-05 00:00:00",
-        "end": "2026-12-28 00:00:00",
+        "start": "2026-12-04 18:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -23856,7 +23685,7 @@
       "slug": "capybara-onsen-at-suzaka-city-zoo",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -24526,7 +24355,7 @@
       "slug": "iluminacoes-de-outono-no-kiyomizu-dera",
       "lang": "pt",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -25318,8 +25147,8 @@
       "slug": "atraksi-kerlap-kerlip-cahaya-sendai",
       "lang": "id",
       "event_date": {
-        "start": "2026-12-05 00:00:00",
-        "end": "2026-12-28 00:00:00",
+        "start": "2026-12-04 18:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -25872,8 +25701,8 @@
       "slug": "sendais-festzug-des-sternenlichts",
       "lang": "de",
       "event_date": {
-        "start": "2026-12-05 00:00:00",
-        "end": "2026-12-28 00:00:00",
+        "start": "2026-12-04 18:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -25966,7 +25795,7 @@
       "slug": "winterfantasie-im-mannou-park",
       "lang": "de",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26326,7 +26155,7 @@
       "slug": "winter-fantasy-at-sanuki-manno-park",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26512,7 +26341,7 @@
       "slug": "saga-light-fantasy",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-13 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26556,7 +26385,7 @@
       "slug": "tokyo-skytree-town-dream-christmas-2020",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-05 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26622,7 +26451,7 @@
       "slug": "takasaki-pageant-of-starlight",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-03-01 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26644,7 +26473,7 @@
       "slug": "karuizawa-winter-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-22 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26758,7 +26587,7 @@
       "slug": "dai-nagoya-winter-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-09 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26780,7 +26609,7 @@
       "slug": "toki-no-sumika-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-03-08 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26802,7 +26631,7 @@
       "slug": "sapporo-white-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26824,7 +26653,7 @@
       "slug": "tama-center-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -26890,7 +26719,7 @@
       "slug": "winter-wonderland-at-moominvalley",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-28 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-13 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -27204,7 +27033,7 @@
       "slug": "tenjin-christmas-market",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -27384,7 +27213,7 @@
       "slug": "santa-hills-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-02 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -27428,7 +27257,7 @@
       "slug": "cocoon-city-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -27540,7 +27369,7 @@
       "slug": "brilliant-earth-garden",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-18 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -27770,7 +27599,7 @@
       "slug": "iluminasi-musim-gugur-kiyomizu-dera",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -27948,7 +27777,7 @@
       "slug": "herbstleuchten-am-kiyomizu-dera",
       "lang": "de",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -27994,7 +27823,7 @@
       "slug": "giochi-di-luce-autunnali-al-kiyomizu-dera",
       "lang": "it",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -28558,7 +28387,7 @@
       "slug": "nabana-no-sato-illuminationen",
       "lang": "de",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -28580,7 +28409,7 @@
       "slug": "jewellumination-im-yomiuri-land",
       "lang": "de",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-05 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -29172,7 +29001,7 @@
       "slug": "cai-hua-zhi-li",
       "lang": "zh_Hans",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -29216,7 +29045,7 @@
       "slug": "ming-hua-zhi-li-deng-hai",
       "lang": "zh_Hant",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -29238,7 +29067,7 @@
       "slug": "festival-cahaya-nabana-no-sato",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -29856,7 +29685,7 @@
       "slug": "jewellumination",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-05 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -30132,7 +29961,7 @@
       "slug": "daigo-light-up-waterfall-and-tunnel",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -30244,7 +30073,7 @@
       "slug": "osenniaia-illiuminaciia-v-kiemidzu-dera",
       "lang": "ru",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -30266,7 +30095,7 @@
       "slug": "mua-thu-lung-linh-kiyomizu-dera",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -30306,12 +30135,12 @@
     {
       "source": "japantravel",
       "id": 60691,
-      "title": "Jingu Gaien Ginkgo Festival 2026",
+      "title": "Jingu Gaien Ginkgo Festival 2027",
       "slug": "jingu-gaien-ginkgo-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
-        "end": "2026-12-01 00:00:00",
+        "start": "2027-11-15 00:00:00",
+        "end": "2027-12-01 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -30468,7 +30297,7 @@
       "slug": "hikarinosumika-illumination-display",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-03-08 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -30486,12 +30315,12 @@
     {
       "source": "japantravel",
       "id": 60583,
-      "title": "Fall Illumination Shinrin Park 2026",
+      "title": "Fall Illumination Shinrin Park 2027",
       "slug": "fall-illumination-shinrin-park",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-14 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-14 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -30512,7 +30341,7 @@
       "slug": "metsa-village-christmas",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -30956,7 +30785,7 @@
       "slug": "иллюминация-в-набана-но-сато",
       "lang": "ru",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -31556,7 +31385,7 @@
       "slug": "나바나노사토-일루미네이션",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -31569,28 +31398,6 @@
         "name": "Activities"
       },
       "url": "https://en.japantravel.com/mie/나바나노사토-일루미네이션/59337",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 59278,
-      "title": "WASHU FES in Nakameguro 2026",
-      "slug": "13th-washu-fes-in-nakameguro",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-08 00:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": true,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/tokyo/13th-washu-fes-in-nakameguro/59278",
       "filtres": []
     },
     {
@@ -31644,7 +31451,7 @@
       "slug": "бриллиантовая-иллюминация-в-ёмиури-лэнд",
       "lang": "ru",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-05 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -31710,7 +31517,7 @@
       "slug": "anh-sang-kho-bau-dao-yomiuri",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-05 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -31732,7 +31539,7 @@
       "slug": "canh-dong-hoa-nabana-no-sato",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -32846,7 +32653,7 @@
       "slug": "goryokakuyi-seuta-ilrumineisyeon",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -33413,7 +33220,7 @@
       "lang": "id",
       "event_date": {
         "start": "2027-02-19 00:00:00",
-        "end": "2027-02-22 00:00:00",
+        "end": "2027-02-21 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -33484,7 +33291,7 @@
       "slug": "festival-cahaya-midosuji-dan-hikari",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-03 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -33576,7 +33383,7 @@
       "slug": "미도수지와-히카리-일루미네이션",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-03 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -33620,7 +33427,7 @@
       "slug": "요미우리-랜드에서의-jewellumination",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-05 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -34041,7 +33848,7 @@
       "lang": "ko",
       "event_date": {
         "start": "2027-02-19 00:00:00",
-        "end": "2027-02-22 00:00:00",
+        "end": "2027-02-21 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -34107,7 +33914,7 @@
       "lang": "vi",
       "event_date": {
         "start": "2027-02-19 00:00:00",
-        "end": "2027-02-22 00:00:00",
+        "end": "2027-02-21 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -34151,7 +33958,7 @@
       "lang": "en",
       "event_date": {
         "start": "2027-02-19 00:00:00",
-        "end": "2027-02-22 00:00:00",
+        "end": "2027-02-21 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -34574,7 +34381,7 @@
       "slug": "dokyo-mega-ilrumineisyeon",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-11 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -34596,7 +34403,7 @@
       "slug": "dong-jing-sheng-da-deng-guang-xiu",
       "lang": "zh_Hant",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-11 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -34618,7 +34425,7 @@
       "slug": "tokyo-mega-illumination-1",
       "lang": "zh_Hans",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-11 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -34640,7 +34447,7 @@
       "slug": "tokyo-mega-illumination-55100",
       "lang": "ja",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-11 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -34658,12 +34465,12 @@
     {
       "source": "japantravel",
       "id": 54918,
-      "title": "Pertunjukan Jazz 2026",
+      "title": "Pertunjukan Jazz 2027",
       "slug": "pertunjukan-jazz",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-14 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-14 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -34860,7 +34667,7 @@
       "slug": "mega-illiuminaciia-v-tokio",
       "lang": "ru",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-11 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -34904,8 +34711,8 @@
       "slug": "세타가야-보로이치-벼룩시장-2018",
       "lang": "ko",
       "event_date": {
-        "start": "2026-12-14 00:00:00",
-        "end": "2026-12-16 00:00:00",
+        "start": "2026-12-15 09:00:00",
+        "end": "2026-12-16 20:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -34948,8 +34755,8 @@
       "slug": "dokyo-ako-gisisai-cugje",
       "lang": "ko",
       "event_date": {
-        "start": "2026-12-12 00:00:00",
-        "end": "2026-12-15 00:00:00",
+        "start": "2026-12-12 07:00:00",
+        "end": "2026-12-14 20:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -35016,7 +34823,7 @@
       "slug": "ramen-egseupo",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -35060,7 +34867,7 @@
       "slug": "kaseuga-wakamiya-onmasseuri",
       "lang": "ko",
       "event_date": {
-        "start": "2026-12-14 00:00:00",
+        "start": "2026-12-15 00:00:00",
         "end": "2026-12-18 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -35440,7 +35247,7 @@
       "slug": "東京聖誕市集",
       "lang": "zh_Hant",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -35730,7 +35537,7 @@
       "slug": "도쿄-크리스마스-마켓",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -35836,12 +35643,12 @@
     {
       "source": "japantravel",
       "id": 53982,
-      "title": "도쿄 식기 축제 2026",
+      "title": "도쿄 식기 축제 2027",
       "slug": "dokyo-siggi-cugje",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-27 00:00:00",
-        "end": "2026-12-03 00:00:00",
+        "start": "2027-11-27 00:00:00",
+        "end": "2027-12-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -35906,7 +35713,7 @@
       "slug": "tokyo-mega-illumination-53911",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-11 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -35924,12 +35731,12 @@
     {
       "source": "japantravel",
       "id": 53876,
-      "title": "치치부 야간 축제 2026",
+      "title": "치치부 야간 축제 2027",
       "slug": "치치부-야간-축제",
       "lang": "ko",
       "event_date": {
-        "start": "2026-12-02 00:00:00",
-        "end": "2026-12-03 00:00:00",
+        "start": "2027-12-02 00:00:00",
+        "end": "2027-12-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -35950,7 +35757,7 @@
       "slug": "타카오-산-가을-단풍닢-축제",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -36126,7 +35933,7 @@
       "slug": "yokohama-ateu-ringkeu",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -36326,7 +36133,7 @@
       "slug": "trinh-dien-anh-sang-mua-dong-marunouchi",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-13 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -36412,12 +36219,12 @@
     {
       "source": "japantravel",
       "id": 53280,
-      "title": "Biểu diễn nhạc Jazz 2026",
+      "title": "Biểu diễn nhạc Jazz 2027",
       "slug": "biểu-diễn-nhạc-jazz",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-14 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-14 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -36434,12 +36241,12 @@
     {
       "source": "japantravel",
       "id": 53279,
-      "title": "Momiji Festival at Togo Park 2026",
+      "title": "Momiji Festival at Togo Park 2027",
       "slug": "jazz-performance",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-14 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-14 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -36462,8 +36269,8 @@
       "slug": "фестиваль-ако-гисисай-в-токио",
       "lang": "ru",
       "event_date": {
-        "start": "2026-12-12 00:00:00",
-        "end": "2026-12-15 00:00:00",
+        "start": "2026-12-12 07:00:00",
+        "end": "2026-12-14 20:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -36574,7 +36381,7 @@
       "slug": "만노우-공원의-겨울-환상",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -36596,7 +36403,7 @@
       "slug": "mua-dong-ky-dieu-tai-cong-vien-mannou",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -36710,7 +36517,7 @@
       "slug": "rospongi-hiljeueseoyi-ilrumineisyeon",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-04 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -36754,8 +36561,8 @@
       "slug": "le-hoi-den-long-nagano",
       "lang": "vi",
       "event_date": {
-        "start": "2027-02-20 00:00:00",
-        "end": "2027-02-23 00:00:00",
+        "start": "2027-02-10 18:00:00",
+        "end": "2027-02-14 21:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -36842,8 +36649,8 @@
       "slug": "le-hoi-chieu-sang-o-sendai",
       "lang": "vi",
       "event_date": {
-        "start": "2026-12-05 00:00:00",
-        "end": "2026-12-28 00:00:00",
+        "start": "2026-12-04 18:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -36859,34 +36666,12 @@
     },
     {
       "source": "japantravel",
-      "id": 51944,
-      "title": "Dream Yosakoi 2026",
-      "slug": "dream-yosakoi-51945",
-      "lang": "fr",
-      "event_date": {
-        "start": "2026-11-07 14:59:00",
-        "end": "2026-11-08 14:59:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/tokyo/dream-yosakoi-51945/51944",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
       "id": 51918,
       "title": "타카야마 가을 축제 2027",
       "slug": "타카야마-가을-축제",
       "lang": "ko",
       "event_date": {
-        "start": "2027-10-08 00:00:00",
+        "start": "2027-10-09 00:00:00",
         "end": "2027-10-10 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -36908,7 +36693,7 @@
       "slug": "mihuneyama-jeongweonyi-gaeul-raiteu-eob",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-05 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -37062,7 +36847,7 @@
       "slug": "anh-sang-mua-thu-o-den-kodai-ji",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -37084,8 +36869,8 @@
       "slug": "ako-gishisai-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-12 00:00:00",
-        "end": "2026-12-15 00:00:00",
+        "start": "2026-12-12 07:00:00",
+        "end": "2026-12-14 20:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -37354,7 +37139,7 @@
       "slug": "mount-takao-autumn-leaves-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -37400,8 +37185,8 @@
       "slug": "setagaya-boroichi-flea-market-december",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-14 00:00:00",
-        "end": "2026-12-16 00:00:00",
+        "start": "2026-12-15 09:00:00",
+        "end": "2026-12-16 20:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -37668,7 +37453,7 @@
       "slug": "illuminations-de-tokyo-dome-city",
       "lang": "fr",
       "event_date": {
-        "start": "2026-11-17 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -37703,28 +37488,6 @@
         "name": "Culture"
       },
       "url": "https://en.japantravel.com/iwate/하나마끼-소민사이/49089",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 48942,
-      "title": "Spooky Halloween Experience at Sanrio Puroland 2026",
-      "slug": "spooky-halloween-experience-at-sanrio-puroland",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 00:00:00",
-        "end": "2026-11-03 00:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 2,
-        "code": "activity",
-        "name": "Activities"
-      },
-      "url": "https://en.japantravel.com/tokyo/spooky-halloween-experience-at-sanrio-puroland/48942",
       "filtres": []
     },
     {
@@ -37956,7 +37719,7 @@
       "slug": "chieu-sang-o-roppongi-hills",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-04 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -38044,7 +37807,7 @@
       "slug": "le-hoi-anh-sang-midosuji-va-hikari",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-03 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -38066,7 +37829,7 @@
       "slug": "midosuji-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-03 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -38110,7 +37873,7 @@
       "slug": "trien-lam-hoa-giang-sinh-tren-awajishima",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-17 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-13 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -38213,28 +37976,6 @@
         "name": "Food"
       },
       "url": "https://en.japantravel.com/miyagi/le-hoi-my-ramen-sendai-festa/47535",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 47418,
-      "title": "Dream Yosakoi 2026",
-      "slug": "dream-yosakoi",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-07 14:59:00",
-        "end": "2026-11-08 14:59:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 3,
-        "code": "culture",
-        "name": "Culture"
-      },
-      "url": "https://en.japantravel.com/tokyo/dream-yosakoi/47418",
       "filtres": []
     },
     {
@@ -39764,8 +39505,8 @@
       "slug": "hang-dong-xanh-o-shibuya",
       "lang": "vi",
       "event_date": {
-        "start": "2026-12-04 00:00:00",
-        "end": "2026-12-25 00:00:00",
+        "start": "2026-12-11 17:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -41968,12 +41709,12 @@
     {
       "source": "japantravel",
       "id": 43514,
-      "title": "Lễ hội về vật dụng bàn ăn Tokyo 2026",
+      "title": "Lễ hội về vật dụng bàn ăn Tokyo 2027",
       "slug": "le-hoi-ve-vat-dung-ban-an-tokyo",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-27 00:00:00",
-        "end": "2026-12-03 00:00:00",
+        "start": "2027-11-27 00:00:00",
+        "end": "2027-12-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -42038,7 +41779,7 @@
       "slug": "ngoi-sao-sang-o-goryokaku",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -42260,7 +42001,7 @@
       "slug": "anh-sang-mua-dong-tokyo-dome-city",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-17 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -42414,12 +42155,12 @@
     {
       "source": "japantravel",
       "id": 42581,
-      "title": "Festival Peralatan Makan Tokyo 2026",
+      "title": "Festival Peralatan Makan Tokyo 2027",
       "slug": "festival-peralatan-makan-tokyo",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-27 00:00:00",
-        "end": "2026-12-03 00:00:00",
+        "start": "2027-11-27 00:00:00",
+        "end": "2027-12-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -42438,12 +42179,12 @@
     {
       "source": "japantravel",
       "id": 42576,
-      "title": "Tokyo Tableware Festival 2026",
+      "title": "Tokyo Tableware Festival 2027",
       "slug": "tableware-festival-2018",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-27 00:00:00",
-        "end": "2026-12-03 00:00:00",
+        "start": "2027-11-27 00:00:00",
+        "end": "2027-12-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -42576,7 +42317,7 @@
       "slug": "iluminasi-musim-dingin-marunouchi",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-13 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -42734,7 +42475,7 @@
       "slug": "hoi-cho-ramen",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -42796,12 +42537,12 @@
     {
       "source": "japantravel",
       "id": 42165,
-      "title": "Lễ hội đêm Chichibu 2026",
+      "title": "Lễ hội đêm Chichibu 2027",
       "slug": "lễ-hội-đêm-chichibu",
       "lang": "vi",
       "event_date": {
-        "start": "2026-12-02 00:00:00",
-        "end": "2026-12-03 00:00:00",
+        "start": "2027-12-02 00:00:00",
+        "end": "2027-12-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -44054,7 +43795,7 @@
       "slug": "marunouchi-winter-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-13 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -44116,12 +43857,12 @@
     {
       "source": "japantravel",
       "id": 41738,
-      "title": "เทศกาลยามราตรี Chichibu  2026",
+      "title": "เทศกาลยามราตรี Chichibu  2027",
       "slug": "เทศกาลยามราตรี-chichibu",
       "lang": "th",
       "event_date": {
-        "start": "2026-12-02 00:00:00",
-        "end": "2026-12-03 00:00:00",
+        "start": "2027-12-02 00:00:00",
+        "end": "2027-12-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -45366,7 +45107,7 @@
       "slug": "งานประดับไฟ-yomiuriland-jewellumination",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-18 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -45388,7 +45129,7 @@
       "slug": "เทศกาลประดับไฟฤดูหนาว-sagamiko",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-03 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-08 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -45542,7 +45283,7 @@
       "slug": "งานประดับไฟฤดูหนาวที่-tokyo-dome-city",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-17 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -45586,7 +45327,7 @@
       "slug": "tokyo-dome-city-winter-lights",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-17 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -45654,7 +45395,7 @@
       "slug": "tokyo-dome-city-winter-lights-garden",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-09 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-18 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -45854,7 +45595,7 @@
       "slug": "เทศกาล-kasuga-wakamiya-on",
       "lang": "th",
       "event_date": {
-        "start": "2026-12-14 00:00:00",
+        "start": "2026-12-15 00:00:00",
         "end": "2026-12-18 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -45942,7 +45683,7 @@
       "slug": "tlaadkhrismaasotekiiyw",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -45964,7 +45705,7 @@
       "slug": "токийский-рождественский-рынок",
       "lang": "ru",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -46008,7 +45749,7 @@
       "slug": "cho-giang-sinh-tokyo",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -46030,7 +45771,7 @@
       "slug": "pasar-natal-tokyo",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -46192,7 +45933,7 @@
       "slug": "御船山楽園-秋のライトアップ",
       "lang": "ja",
       "event_date": {
-        "start": "2026-11-05 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -47468,7 +47209,7 @@
       "slug": "vuon-mifuneyama-ruc-ro-vao-thu",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-05 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -47786,7 +47527,7 @@
       "slug": "san-bang-nghe-thuat-yokohama",
       "lang": "vi",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -49238,7 +48979,7 @@
       "slug": "la-patinoire-art-rink-de-yokohama",
       "lang": "fr",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -49306,7 +49047,7 @@
       "slug": "le-hoi-mua-thu-takayama",
       "lang": "vi",
       "event_date": {
-        "start": "2027-10-08 00:00:00",
+        "start": "2027-10-09 00:00:00",
         "end": "2027-10-10 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -49648,7 +49389,7 @@
       "slug": "ngaanpradabaifrduuaibaimrwngthiiswnmifuenayama",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-05 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -49692,7 +49433,7 @@
       "slug": "iluminasi-taman-bunga-ashikaga",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-01 15:30:00",
+        "start": "2026-12-01 15:30:00",
         "end": "2027-02-14 20:30:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -50382,7 +50123,7 @@
       "slug": "laanhimasilpaaehngoyokhaamaa",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -50562,7 +50303,7 @@
       "slug": "arena-seni-yokohama",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -50584,7 +50325,7 @@
       "slug": "pameran-ramen",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -50900,7 +50641,7 @@
       "slug": "ramen-expo",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -50922,8 +50663,8 @@
       "slug": "the-blue-cave",
       "lang": "th",
       "event_date": {
-        "start": "2026-12-04 00:00:00",
-        "end": "2026-12-25 00:00:00",
+        "start": "2026-12-11 17:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -50944,7 +50685,7 @@
       "slug": "yebisu",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-14 16:00:00",
+        "start": "2026-12-01 16:00:00",
         "end": "2026-12-25 23:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -50988,7 +50729,7 @@
       "slug": "yokohama-art-rink",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-15 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51010,7 +50751,7 @@
       "slug": "tokyo-christmas-market",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51032,7 +50773,7 @@
       "slug": "le-hoi-kasuga-wakamiya-on-matsuri",
       "lang": "vi",
       "event_date": {
-        "start": "2026-12-14 00:00:00",
+        "start": "2026-12-15 00:00:00",
         "end": "2026-12-18 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51056,7 +50797,7 @@
       "slug": "kasuga-wakamiya-on-matsuri-1",
       "lang": "id",
       "event_date": {
-        "start": "2026-12-14 00:00:00",
+        "start": "2026-12-15 00:00:00",
         "end": "2026-12-18 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51124,7 +50865,7 @@
       "slug": "iluminasi-di-taman-mifuneyama",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-05 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51146,7 +50887,7 @@
       "slug": "illumination-automnale-rikugien",
       "lang": "fr",
       "event_date": {
-        "start": "2026-11-28 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-09 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51212,7 +50953,7 @@
       "slug": "iluminasi-musim-gugur-rikugien",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-28 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-09 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51330,7 +51071,7 @@
       "slug": "illuminations-de-noel-ebisu",
       "lang": "fr",
       "event_date": {
-        "start": "2026-11-14 16:00:00",
+        "start": "2026-12-01 16:00:00",
         "end": "2026-12-25 23:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51352,7 +51093,7 @@
       "slug": "yebisu-christmas-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-14 16:00:00",
+        "start": "2026-12-01 16:00:00",
         "end": "2026-12-25 23:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51374,7 +51115,7 @@
       "slug": "rikugien-garden-autumn-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-28 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-09 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51396,7 +51137,7 @@
       "slug": "ashikaga-flower-park-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 15:30:00",
+        "start": "2026-12-01 15:30:00",
         "end": "2027-02-14 20:30:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51418,8 +51159,8 @@
       "slug": "shibuya-blue-cave-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-04 00:00:00",
-        "end": "2026-12-25 00:00:00",
+        "start": "2026-12-11 17:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -51530,7 +51271,7 @@
       "slug": "mifuneyama-garden-autumn-light-up",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-05 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -51758,7 +51499,7 @@
       "slug": "ethskaalrduuaibaimrwngthaakhaayaama",
       "lang": "th",
       "event_date": {
-        "start": "2027-10-08 00:00:00",
+        "start": "2027-10-09 00:00:00",
         "end": "2027-10-10 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -52030,7 +51771,7 @@
       "slug": "osennii-festival-takaiama",
       "lang": "ru",
       "event_date": {
-        "start": "2027-10-08 00:00:00",
+        "start": "2027-10-09 00:00:00",
         "end": "2027-10-10 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -52052,7 +51793,7 @@
       "slug": "festival-musim-gugur-takayama",
       "lang": "id",
       "event_date": {
-        "start": "2027-10-08 00:00:00",
+        "start": "2027-10-09 00:00:00",
         "end": "2027-10-10 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -52188,12 +51929,12 @@
     {
       "source": "japantravel",
       "id": 32007,
-      "title": "Chichibu Night Festival 2026",
+      "title": "Chichibu Night Festival 2027",
       "slug": "chichibu-night-festival",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-02 00:00:00",
-        "end": "2026-12-03 00:00:00",
+        "start": "2027-12-02 00:00:00",
+        "end": "2027-12-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -52216,7 +51957,7 @@
       "slug": "kasuga-wakamiya-on-matsuri",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-14 00:00:00",
+        "start": "2026-12-15 00:00:00",
         "end": "2026-12-18 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -52312,7 +52053,7 @@
       "slug": "takayama-autumn-festival",
       "lang": "en",
       "event_date": {
-        "start": "2027-10-08 00:00:00",
+        "start": "2027-10-09 00:00:00",
         "end": "2027-10-10 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -52360,8 +52101,8 @@
       "slug": "espetaculo-de-luzes-estelares-de-sendai",
       "lang": "pt",
       "event_date": {
-        "start": "2026-12-05 00:00:00",
-        "end": "2026-12-28 00:00:00",
+        "start": "2026-12-04 18:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -52658,7 +52399,7 @@
       "slug": "aifpradabkhrismaasthii-otekiiyw-midthaawn",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -53009,7 +52750,7 @@
       "slug": "ethskaalpradabaifrduuaibaimrwngthiiwadkhioyamichu-edara",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -53237,7 +52978,7 @@
       "slug": "kiyomijeudera-gaeul-jeondeung",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -53307,7 +53048,7 @@
       "slug": "illuminations-kiyomizu-dera",
       "lang": "fr",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -53353,7 +53094,7 @@
       "slug": "kiyomizu-dera-autumn-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-21 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-07 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54313,7 +54054,7 @@
       "slug": "ngaanaesdngdkaimkhrismaastthiiawacchichima",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-17 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-13 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54335,7 +54076,7 @@
       "slug": "staar-illuumienchan-khngpraakaarokaeriiywkhakhu",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54357,7 +54098,7 @@
       "slug": "pameran-bunga-natal-di-awajishima",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-17 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-13 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54403,7 +54144,7 @@
       "slug": "เทศกาลแฟนตาซีฤดูหนาวที่สวน-mannou",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54425,7 +54166,7 @@
       "slug": "christmas-flower-show-on-awajishima",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-17 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-13 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54497,7 +54238,7 @@
       "slug": "讃岐まんのう公園ウインターファンタジー",
       "lang": "ja",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54563,7 +54304,7 @@
       "slug": "dian-liang-wu-leng-guo",
       "lang": "zh_Hant",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54585,7 +54326,7 @@
       "slug": "wu-leng-guo-zhi-xing-guang-zhao-ming",
       "lang": "zh_Hans",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54607,7 +54348,7 @@
       "slug": "winter-fantasy-parc-manno",
       "lang": "fr",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54677,7 +54418,7 @@
       "slug": "iluminasi-bintang-goryokaku",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54699,8 +54440,8 @@
       "slug": "sendai-pajenteu-ilrumineisyeon",
       "lang": "ko",
       "event_date": {
-        "start": "2026-12-05 00:00:00",
-        "end": "2026-12-28 00:00:00",
+        "start": "2026-12-04 18:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -54721,7 +54462,7 @@
       "slug": "star-illumination-of-goryokaku",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-30 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-02-28 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54767,7 +54508,7 @@
       "slug": "fantasi-musim-dingin-di-taman-mannou",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54789,7 +54530,7 @@
       "slug": "winter-fantasy-in-mannou-park",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-29 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-12 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54811,7 +54552,7 @@
       "slug": "les-illuminations-de-roppongi-hills",
       "lang": "fr",
       "event_date": {
-        "start": "2026-11-04 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -54997,7 +54738,7 @@
       "slug": "iluminasi-di-roppongi-hill",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-04 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -55135,7 +54876,7 @@
       "slug": "jewellumination-yomiuri-land-tokyo",
       "lang": "fr",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-05 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -55273,7 +55014,7 @@
       "slug": "jewellumination-di-yomiuri-land",
       "lang": "id",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-05 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -55343,7 +55084,7 @@
       "slug": "jewellumination-at-yomiuri-land",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-04-05 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -57119,7 +56860,7 @@
       "slug": "الإضاءة-في-روبونجي-هيلز",
       "lang": "ar",
       "event_date": {
-        "start": "2026-11-04 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -57141,8 +56882,8 @@
       "slug": "مدينة-سينداي-وأضواء-النجوم",
       "lang": "ar",
       "event_date": {
-        "start": "2026-12-05 00:00:00",
-        "end": "2026-12-28 00:00:00",
+        "start": "2026-12-04 18:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -57439,8 +57180,8 @@
       "slug": "festival-lampion-nagano",
       "lang": "id",
       "event_date": {
-        "start": "2027-02-20 00:00:00",
-        "end": "2027-02-23 00:00:00",
+        "start": "2027-02-10 18:00:00",
+        "end": "2027-02-14 21:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -57460,11 +57201,11 @@
       "source": "japantravel",
       "id": 18778,
       "title": "Nagano Lantern Festival 2027",
-      "slug": "nagano-zenkoji-lantern-festival",
+      "slug": "nagano-lantern-festival",
       "lang": "en",
       "event_date": {
-        "start": "2027-02-20 00:00:00",
-        "end": "2027-02-23 00:00:00",
+        "start": "2027-02-10 18:00:00",
+        "end": "2027-02-14 21:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -57475,7 +57216,7 @@
         "code": null,
         "name": null
       },
-      "url": "https://en.japantravel.com/nagano/nagano-zenkoji-lantern-festival/18778",
+      "url": "https://en.japantravel.com/nagano/nagano-lantern-festival/18778",
       "filtres": [
         "Festivals"
       ]
@@ -57529,12 +57270,12 @@
     {
       "source": "japantravel",
       "id": 18159,
-      "title": "Autumn Maple Festival at Togo Park 2026",
+      "title": "Autumn Maple Festival at Togo Park 2027",
       "slug": "autumn-maple-festival-at-togo-park",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-14 00:00:00",
-        "end": "2026-11-30 00:00:00",
+        "start": "2027-11-14 00:00:00",
+        "end": "2027-11-30 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -57689,7 +57430,7 @@
       "slug": "tokyo-midtown-xmas-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -57871,7 +57612,7 @@
       "slug": "なばなの里イリュミネーション",
       "lang": "ja",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -57893,7 +57634,7 @@
       "slug": "свет-осени-кодай-дзи",
       "lang": "ru",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -57915,7 +57656,7 @@
       "slug": "高台寺-秋のライトアップ",
       "lang": "ja",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -57937,7 +57678,7 @@
       "slug": "고다이지의-가을-조명",
       "lang": "ko",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -57959,7 +57700,7 @@
       "slug": "kodai-ji-autumn-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-14 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -57994,28 +57735,6 @@
         "name": "Activities"
       },
       "url": "https://en.japantravel.com/kanagawa/chrysanthemum-exhibit-at-sankeien-garden-yokohama/16502",
-      "filtres": []
-    },
-    {
-      "source": "japantravel",
-      "id": 16455,
-      "title": "Mashiko Autumn Pottery Fair 2026",
-      "slug": "mashiko-autumn-pottery-fair",
-      "lang": "en",
-      "event_date": {
-        "start": "2026-11-01 09:00:00",
-        "end": "2026-11-03 17:00:00",
-        "unknown_start_time": null,
-        "unknown_end_time": null
-      },
-      "event_general_price": 0,
-      "event_free": false,
-      "category": {
-        "id": 7,
-        "code": "shopping",
-        "name": "Shopping"
-      },
-      "url": "https://en.japantravel.com/tochigi/mashiko-autumn-pottery-fair/16455",
       "filtres": []
     },
     {
@@ -59735,8 +59454,8 @@
       "slug": "ความงามของแสงดาวของเซนได",
       "lang": "th",
       "event_date": {
-        "start": "2026-12-05 00:00:00",
-        "end": "2026-12-28 00:00:00",
+        "start": "2026-12-04 18:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -60357,8 +60076,8 @@
       "slug": "sendai-pageant-of-starlight",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-05 00:00:00",
-        "end": "2026-12-28 00:00:00",
+        "start": "2026-12-04 18:00:00",
+        "end": "2026-12-27 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -60445,7 +60164,7 @@
       "slug": "六本木ヒルズのイリュミネーション",
       "lang": "ja",
       "event_date": {
-        "start": "2026-11-04 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -60599,7 +60318,7 @@
       "slug": "การแสดงแสงไฟที่นะบานะโนะซาโตะ",
       "lang": "th",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -61828,11 +61547,11 @@
       "source": "japantravel",
       "id": 3698,
       "title": "Osaka Hikari-Renaissance Light-up 2026",
-      "slug": "osaka-christmas-hikari-renaissance",
+      "slug": "hikari-renaissance",
       "lang": "en",
       "event_date": {
-        "start": "2026-12-14 00:00:00",
-        "end": "2026-12-25 00:00:00",
+        "start": "2026-12-11 17:00:00",
+        "end": "2026-12-25 22:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
       },
@@ -61843,7 +61562,7 @@
         "code": "activity",
         "name": "Activities"
       },
-      "url": "https://en.japantravel.com/osaka/osaka-christmas-hikari-renaissance/3698",
+      "url": "https://en.japantravel.com/osaka/hikari-renaissance/3698",
       "filtres": []
     },
     {
@@ -61899,7 +61618,7 @@
       "slug": "keyakizaka-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-04 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2026-12-25 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -62245,7 +61964,7 @@
       "slug": "dreamination-illuminations",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-07 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-01-03 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -63429,7 +63148,7 @@
       "slug": "sagamiko-illumillion",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-15 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-10 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
@@ -63709,7 +63428,7 @@
       "slug": "nabana-no-sato-winter-illumination",
       "lang": "en",
       "event_date": {
-        "start": "2026-11-01 00:00:00",
+        "start": "2026-12-01 00:00:00",
         "end": "2027-05-31 00:00:00",
         "unknown_start_time": null,
         "unknown_end_time": null
